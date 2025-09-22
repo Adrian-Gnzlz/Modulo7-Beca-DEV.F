@@ -1,0 +1,12 @@
+{
+  "name": "clase04",
+  "version": "1.0.0",
+  "main": "servidor.js",
+  "type": "module",
+  "scripts": {
+    "start": "node servidor.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
